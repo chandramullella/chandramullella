@@ -47,8 +47,8 @@
 
 ### 📚 Other
 [![Machine Learning Fundamentals Micro-Credential](https://images.credly.com/size/85x85/images/70b7f41e-7711-426d-8e87-e6a7b14d3790/image.png)](https://www.credly.com/badges/0518ee31-c847-4fea-94ba-3f0ccf7cd5e1)
-[![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/85x85/images/0dc62494-dc94-469a-83af-e35309f27356/blob)](https://www.credly.com/badges/b86cf8d0-2fb4-42a2-a280-2b1adf93a0c7)
-[![HashiCorp Certified: Terraform Associate (002)](https://images.credly.com/size/85x85/images/cd038261-9d1c-4792-bc62-3a3b5bda175c/blob)](https://www.credly.com/badges/eadf5656-0aa2-432a-afda-ae86830b7c41)
+[![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/85x85/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob)](https://www.credly.com/badges/b86cf8d0-2fb4-42a2-a280-2b1adf93a0c7)
+[![HashiCorp Certified: Terraform Associate (002)](https://images.credly.com/size/85x85/images/d98ebbc2-1e29-408e-b6c2-07d3116cd10f/blob)](https://www.credly.com/badges/eadf5656-0aa2-432a-afda-ae86830b7c41)
 [![[PCEP-30-01] PCEP – Certified Entry-Level Python Programmer](https://images.credly.com/size/85x85/images/d8017c77-3cc0-4fdf-8e17-62e50632812e/bronze_1_small.png)](https://www.credly.com/badges/73f51381-2a27-41a5-8e2d-20af06d207a0)
 [![Linux Essentials Certificate](https://images.credly.com/size/85x85/images/1d36cb36-20fc-4961-8d70-6307c015d1aa/blob)](https://www.credly.com/badges/8376241c-4b0a-45d9-990d-45866752c1f8)
 <!-- END CREDLY BADGES -->
